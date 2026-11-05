@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "myeline",
+  "version": "1.0.0",
+  "description": "Memory with receipts for Hermes: a remote MCP cortex where every fact carries its source, nothing goes live until you approve it, and one retraction stops a stale fact in every connected assistant at once.",
+  "author": {
+    "name": "Sandbox Group LLC",
+    "url": "https://myeline.si"
+  },
+  "homepage": "https://myeline.si",
+  "repository": "https://github.com/Sandbox-Group-LLC/myeline-hermes",
+  "license": "MIT",
+  "keywords": ["memory", "mcp", "provenance", "review-queue", "retraction"]
+}
