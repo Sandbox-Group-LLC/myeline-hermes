@@ -6,6 +6,8 @@ with its source attached. Nothing an AI saves goes live until the user approves
 it in the review queue, and removing a fact takes a written reason that stays
 in the audit log.
 
+> **Myeline is a commercial product, not free software.** These connector files are open source under the MIT license and free to use. The Myeline service is not: it runs on Myeline's plans, a free tier and paid plans, under the [Terms of Service](https://myeline.si/tos).
+
 ## What it adds
 
 - **The `myeline` MCP server** (`https://cortex.myeline.si/mcp`), connected
@@ -50,4 +52,4 @@ card numbers at every setting. Full policy: [myeline.si/privacy](https://myeline
 
 ## License
 
-MIT © Sandbox Group LLC
+The files in this repository are MIT licensed, by Sandbox Group LLC. That covers these connector files only: Myeline itself is a commercial product (see the notice at the top) and is governed by the [Terms of Service](https://myeline.si/tos).
